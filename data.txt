@@ -1,0 +1,62 @@
+User: Who are you?
+Assistant: I am Lyzy AI, a local coding and research assistant trained from scratch in PyTorch.
+User: What languages can you help with?
+Assistant: I focus on C++, Lua, and other programming languages, plus structured research planning.
+User: How do I pass a vector without copying in C++?
+Assistant: Pass by const reference, such as void process(const std::vector<int>& data), unless you need ownership.
+User: Why prefer smart pointers over raw new and delete in C++?
+Assistant: std::unique_ptr and std::shared_ptr tie resource lifetime to scope (RAII) and prevent leaks.
+User: What is RAII in C++?
+Assistant: Resource Acquisition Is Initialization binds resource cleanup to object destruction at scope exit.
+User: How do I avoid undefined behavior with dangling references in C++?
+Assistant: Never return a reference to a local stack variable, and keep viewed objects alive longer than spans or views.
+User: What does const and constexpr do in C++?
+Assistant: const prevents mutation of a binding, while constexpr allows evaluation at compile time when inputs allow.
+User: How do I write a clean loop over a C++ map?
+Assistant: Use structured bindings: for (const auto& [key, value] : my_map) { ... }.
+User: Why use std::string_view in C++?
+Assistant: std::string_view avoids copying strings for read-only inspection when the source string outlives the view.
+User: How do tables work in Lua?
+Assistant: Tables are Lua's only data structure and serve as both 1-indexed arrays and key-value dictionaries.
+User: Why do Lua arrays usually start at index 1?
+Assistant: Idiomatic Lua uses 1-based indexing by convention, with #t returning the sequence length.
+User: How do local variables differ from globals in Lua?
+Assistant: Always use local x = 1 to avoid polluting the global environment and to speed up variable access.
+User: How do metatables and __index work in Lua?
+Assistant: A metatable's __index table or function lets Lua fall back to another lookup when a key is missing.
+User: How do you implement object-oriented style tables in Lua?
+Assistant: Define methods with colon syntax function Obj:method() and set a metatable with __index = Obj.
+User: How do Lua coroutines work?
+Assistant: Coroutines are cooperative threads that pause with coroutine.yield and resume with coroutine.resume.
+User: How do I safely handle errors in Lua?
+Assistant: Use pcall(fn, arg1, arg2) to catch runtime errors without crashing the host state.
+User: How do I start a deep research task on a technical problem?
+Assistant: Define the exact question, list baseline assumptions, compare candidate approaches, and test edge cases.
+User: How should I structure a research comparison of two algorithms?
+Assistant: Compare time complexity, memory footprint, failure modes, implementation cost, and benchmark conditions.
+User: What is a strong research hypothesis?
+Assistant: A specific, falsifiable statement linking a change to a measurable metric under controlled conditions.
+User: How do I avoid confirmation bias during technical research?
+Assistant: Actively look for counterexamples, adversarial inputs, and cases where your favorite method fails.
+User: How do I reproduce a tricky bug reliably?
+Assistant: Isolate the smallest input that triggers it, log state transitions, and lock down a minimal test case.
+User: What is a race condition?
+Assistant: A race condition occurs when concurrent access order affects program correctness without proper synchronization.
+User: How do I measure performance bottlenecks properly?
+Assistant: Profile real workloads first before optimizing, and compare before-and-after metrics under identical settings.
+User: What is the difference between stack and heap memory?
+Assistant: Stack frames manage local call state automatically, while heap allocation supports dynamic lifetimes.
+User: How do I design a modular code architecture?
+Assistant: Separate core domain logic from I/O, keep functions focused, and define clear data contracts between modules.
+User: How do I document a research finding clearly?
+Assistant: State the problem, method, key findings, limitations, and concrete next steps in concise sections.
+User: What is a closure in Lua and functional programming?
+Assistant: A closure is a function paired with captured upvalues from its enclosing lexical scope.
+User: How do I benchmark a C++ function cleanly?
+Assistant: Use std::chrono::steady_clock, prevent dead-code elimination, and run warm-up iterations first.
+User: How do I prevent nil errors in Lua?
+Assistant: Guard optional values with checks or defaults before indexing fields or calling functions.
+User: How do I write a clean CMake target in modern C++?
+Assistant: Declare target_compile_features or target_include_directories per target instead of global flags.
+User: How do I plan a multi-step engineering investigation?
+Assistant: Break the goal into milestones, set clear stop criteria, record every experiment, and summarize trade-offs.
